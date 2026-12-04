@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e9ddc9">
+  <meta name="description" content="Portofolio Shofwa Tunnisa.">
+  <title>Shofwa Tunnisa — Portofolio</title>
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+  <section class="cover" id="cover" aria-label="Sampul portofolio">
+    <div class="cover-copy">
+      <div class="overline">Portofolio · 2026</div>
+      <h1>Shofwa <span>Tunnisa</span></h1>
+      <p class="cover-subtitle">A little world, made with intention.</p>
+      <button class="enter-button" id="enter" type="button">Masuk ke portofolio <span aria-hidden="true">→</span></button>
+      <div class="cover-index">PERSONAL ARCHIVE &nbsp; / &nbsp; 01—06</div>
+    </div>
+    <div class="portrait-wrap">
+      <div class="portrait" id="portrait">
+        <img src="foto-shofwa.jpeg" alt="Foto Shofwa Tunnisa">
+        <svg class="portrait-art" viewBox="0 0 400 510" role="img" aria-label="Ilustrasi sementara untuk area foto Shofwa">
+          <defs>
+            <linearGradient id="portraitBg" x1="0" x2="1" y1="0" y2="1">
+              <stop stop-color="#d29570"/><stop offset="1" stop-color="#8f5140"/>
+            </linearGradient>
+            <linearGradient id="coat" x1="0" x2="1" y1="0" y2="1">
+              <stop stop-color="#38302b"/><stop offset="1" stop-color="#1f2524"/>
+            </linearGradient>
+          </defs>
+          <rect width="400" height="510" fill="url(#portraitBg)"/>
+          <circle cx="302" cy="106" r="95" fill="#e8c7a6" opacity=".22"/>
+          <path d="M37 510c12-101 70-153 164-153s151 52 162 153Z" fill="url(#coat)"/>
+          <path d="M139 510c15-81 29-134 63-158 34 24 47 77 62 158Z" fill="#e8ddc8"/>
+          <path d="M125 204c1-76 33-119 86-119 56 0 88 47 81 126l-11 110c-4 40-30 65-72 65-44 0-68-27-74-68Z" fill="#593b34"/>
+          <ellipse cx="204" cy="240" rx="60" ry="78" fill="#bc8063"/>
+          <path d="M143 211c-1-63 25-113 77-113 41 0 65 29 69 84-20-4-38-22-47-43-14 28-46 43-97 45Z" fill="#342a27"/>
+          <path d="M151 201c-10 38-6 101 14 130-31-12-47-44-44-86 2-38 12-73 26-95Z" fill="#342a27"/>
+          <path d="M262 192c11 35 13 96-3 133 31-15 44-48 38-88-5-36-16-67-29-85Z" fill="#342a27"/>
+          <path d="M176 236h15m32 0h15" stroke="#382a26" stroke-width="3" stroke-linecap="round"/>
+          <path d="M195 276c8 7 19 7 27 0" fill="none" stroke="#75463c" stroke-width="2" stroke-linecap="round"/>
+          <path d="M187 322v35m35-35v35" stroke="#a56b53" stroke-width="3"/>
+          <path d="M164 220h22m32 0h22" stroke="#342a27" stroke-width="2"/>
+          <circle cx="203" cy="346" r="4" fill="#d6b171"/>
+        </svg>
+        <label class="portrait-caption" for="photo-upload"><span>Pilih fotomu</span><span id="photo-status">JPG · PNG · WEBP</span></label>
+      </div>
+      <input class="photo-input" id="photo-upload" type="file" accept="image/*" aria-label="Pilih foto untuk sampul portofolio">
+      <div class="cover-sidenote">ruang kecil untuk hal-hal besar</div>
+    </div>
+  </section>
+
+  <main class="portfolio" id="portfolio" aria-live="polite">
+    <header class="masthead">
+      <a class="wordmark" href="#cover" id="wordmark" aria-label="Kembali ke sampul"><span class="wordmark-mark">ST</span><span>SHOFWA TUNNISA</span></a>
+      <nav class="primary-nav" aria-label="Navigasi utama">
+        <button class="nav-link is-active" type="button" data-page-target="0" data-nav-section="home" aria-current="page">Home</button>
+        <button class="nav-link" type="button" data-page-target="1" data-nav-section="about">About</button>
+        <button class="nav-link" type="button" data-page-target="2" data-nav-section="skills">Skills</button>
+        <button class="nav-link" type="button" data-page-target="0" data-nav-section="projects">Projects</button>
+        <button class="nav-link" type="button" data-page-target="3" data-nav-section="experience">Experience</button>
+        <button class="nav-link" type="button" data-page-target="5" data-nav-section="contact">Kontak</button>
+      </nav>
+      <div class="masthead-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Aktifkan tema gelap" aria-pressed="false" title="Ganti tema"><span class="theme-icon" aria-hidden="true">☾</span></button>
+        <button class="resume-button" type="button" disabled title="Tambahkan file resume.pdf di folder proyek untuk mengaktifkan tombol ini.">Resume</button>
+        <button class="connect-button" type="button" data-page-target="5" data-nav-section="contact">Hubungi Saya</button>
+      </div>
+    </header>
+
+    <section class="page deck-page" data-page="0" aria-label="Peta proyek">
+      <div class="page-kicker">01 / Peta proyek</div>
+      <h2 class="page-title">Temukan di mana<br><em>ide-ide berakar.</em></h2>
+      <p class="page-intro">Pilih salah satu cabang untuk membuka cerita di balik proyeknya.</p>
+      <div class="map">
+        <svg class="branch-art" viewBox="0 0 1000 500" preserveAspectRatio="none" aria-hidden="true">
+          <path class="trunk" d="M500 500 C494 425 508 376 500 311 C490 233 496 168 493 71"/>
+          <path class="branch" d="M500 343 C431 318 354 284 270 206 C224 164 178 148 105 145"/>
+          <path class="branch" d="M497 282 C540 234 579 174 619 105 C649 53 710 43 777 44"/>
+          <path class="branch" d="M498 252 C565 233 644 222 728 187 C785 163 837 151 910 152"/>
+          <path class="branch" d="M505 388 C578 350 636 323 702 285 C754 255 803 253 871 267"/>
+          <path class="twig" d="M271 207 C250 172 244 140 252 107 M335 270 C331 226 342 199 366 177"/>
+          <path class="twig" d="M620 106 C600 75 600 52 615 28 M681 68 C697 41 719 31 746 32"/>
+          <path class="twig" d="M730 187 C733 153 751 130 780 115 M821 160 C837 132 860 119 887 117"/>
+          <path class="twig" d="M704 285 C697 252 704 225 728 205 M793 257 C806 231 827 218 853 219"/>
+        </svg>
+        <div class="map-seed" aria-hidden="true">st.</div>
+        <button class="project-node node-1" type="button" data-project="teduh">
+          <span class="node-dot"></span><span class="node-text"><strong>Ruang Teduh</strong><small>Product · 2025</small></span>
+        </button>
+        <button class="project-node node-2" type="button" data-project="senja">
+          <span class="node-dot"></span><span class="node-text"><strong>Senja Studio</strong><small>Brand · 2024</small></span>
+        </button>
+        <button class="project-node node-3" type="button" data-project="jejak">
+          <span class="node-dot"></span><span class="node-text"><strong>Jejak Kota</strong><small>Web app · 2024</small></span>
+        </button>
+        <button class="project-node node-4" type="button" data-project="aksara">
+          <span class="node-dot"></span><span class="node-text"><strong>Aksara Lokal</strong><small>Editorial · 2023</small></span>
+        </button>
+        <div class="map-note">setiap ujung punya cerita sendiri</div>
+      </div>
+    </section>
+
+    <section class="page deck-page" data-page="1" aria-label="Tentang saya" hidden>
+      <div class="about-layout">
+        <div class="about-photo">
+          <img src="foto-shofwa.jpeg" alt="Shofwa Tunnisa mengenakan hijab hitam">
+        </div>
+        <div class="about-copy">
+          <div class="page-kicker">02 / Tentang saya</div>
+          <h2 class="page-title">Seseorang di balik<br><em>layar dan sketsa.</em></h2>
+          <p class="lead">Saya Shofwa Tunnisa. Saya suka membuat hal rumit terasa lebih sederhana—tanpa menghilangkan karakternya.</p>
+          <p>Perjalanan saya ada di antara desain dan teknologi. Saya senang mengamati cara orang memakai sebuah produk, lalu menerjemahkan temuannya menjadi pengalaman yang terasa alami.</p>
+          <p>Saat tidak sedang mengutak-atik detail, saya biasanya mencari tempat baru, membaca, atau mengumpulkan inspirasi warna dari benda sehari-hari.</p>
+          <div class="about-signature">senang berkenalan, Shofwa</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page deck-page" data-page="2" aria-label="Keahlian" hidden>
+      <div class="page-kicker">03 / Keahlian</div>
+      <h2 class="page-title">Bukan sihir.<br><em>Cuma banyak latihan.</em></h2>
+      <div class="skills-layout">
+        <button class="chest-scene" id="chest" type="button" aria-label="Buka peti keahlian" aria-pressed="false">
+          <svg class="chest-svg" viewBox="0 0 380 300" role="img" aria-label="Peti kayu terracotta">
+            <ellipse class="chest-glow" cx="190" cy="126" rx="132" ry="93" fill="#d27d5c" opacity=".28"/>
+            <path d="M66 158h248v94H66z" fill="#8d432f" stroke="#3b2a22" stroke-width="4"/>
+            <path d="M66 178h248v14H66z" fill="#bf6847"/>
+            <path d="M80 203h220v49H80z" fill="#a95439"/>
+            <path d="M96 204v48m188-48v48" stroke="#6b382a" stroke-width="4"/>
+            <path d="M61 151h258v19H61z" fill="#d18a60" stroke="#3b2a22" stroke-width="4"/>
+            <g class="chest-lid">
+              <path d="M66 148c0-54 42-91 124-91s124 37 124 91H66z" fill="#b85c3d" stroke="#3b2a22" stroke-width="4"/>
+              <path d="M91 139c5-36 37-60 99-60s94 24 99 60H91z" fill="#d18358"/>
+              <path d="M91 137h198m-151-68v22m104-22v22" stroke="#76402e" stroke-width="5"/>
+            </g>
+            <path d="M174 173h32v39h-32z" fill="#e9b46b" stroke="#3b2a22" stroke-width="3"/>
+            <path d="M183 187h14m-7-8v22" stroke="#75402d" stroke-width="3"/>
+            <path d="M44 255h292" stroke="#382a22" stroke-width="5" stroke-linecap="round"/>
+          </svg>
+          <span class="chest-hint">ketuk untuk membuka</span>
+        </button>
+        <div class="skill-panel">
+          <div class="skill-list">
+            <div class="skill-chip"><span class="skill-glyph">J</span><span><strong>Java</strong><small>Programming</small></span></div>
+            <div class="skill-chip"><span class="skill-glyph">F</span><span><strong>Figma</strong><small>UI / prototyping</small></span></div>
+            <div class="skill-chip"><span class="skill-glyph">H</span><span><strong>HTML & CSS</strong><small>Frontend</small></span></div>
+            <div class="skill-chip"><span class="skill-glyph">JS</span><span><strong>JavaScript</strong><small>Web interaction</small></span></div>
+            <div class="skill-chip"><span class="skill-glyph">R</span><span><strong>React</strong><small>Web interface</small></span></div>
+            <div class="skill-chip"><span class="skill-glyph">G</span><span><strong>Git</strong><small>Version control</small></span></div>
+            <div class="skill-chip"><span class="skill-glyph">UX</span><span><strong>UX research</strong><small>Product thinking</small></span></div>
+            <div class="skill-chip"><span class="skill-glyph">UI</span><span><strong>Design system</strong><small>UI craft</small></span></div>
+          </div>
+          <p class="skill-panel-note">Tekan peti untuk membuka dan melihat isi keahlian.</p>
+          <span class="sample-note">Sesuaikan daftar dengan skill aslimu</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="page deck-page" data-page="3" aria-label="Pengalaman" hidden>
+      <div class="page-kicker">04 / Catatan perjalanan</div>
+      <h2 class="page-title">Tempat saya<br><em>bertumbuh.</em></h2>
+      <p class="page-intro">Setiap pengalaman meninggalkan sesuatu: cara baru bekerja, bertanya, dan melihat masalah.</p>
+      <div class="timeline">
+        <article class="timeline-item"><div class="timeline-date">2025 — SEKARANG</div><h3>Frontend Developer · Studio Arah</h3><p>Mengembangkan antarmuka web responsif dan bekerja bersama tim desain untuk menjaga detail pengalaman tetap konsisten.</p></article>
+        <article class="timeline-item"><div class="timeline-date">2024 — 2025</div><h3>UI/UX Design Intern · Ruang Karya</h3><p>Membantu riset ringan, membuat alur wireframe, dan mengubah masukan pengguna menjadi prototipe yang dapat diuji.</p></article>
+        <article class="timeline-item"><div class="timeline-date">2022 — 2024</div><h3>Studi & proyek mandiri</h3><p>Belajar dasar rekayasa perangkat lunak, eksplorasi desain antarmuka, dan membangun beberapa proyek kecil dari awal.</p></article>
+      </div>
+      <span class="sample-note">Pengalaman di atas hanya contoh</span>
+    </section>
+
+    <section class="page deck-page" data-page="4" aria-label="Sertifikasi" hidden>
+      <div class="page-kicker">05 / Hal yang saya pelajari</div>
+      <h2 class="page-title">Bekal kecil<br><em>untuk perjalanan jauh.</em></h2>
+      <p class="page-intro">Kursus, kelas, dan catatan belajar yang ikut membentuk cara saya berkarya.</p>
+      <div class="cert-grid">
+        <article class="certificate"><span class="cert-seal">01</span><div><h3>UI/UX Design Fundamentals</h3><p>Interaction Design Foundation · 2025</p></div><div class="cert-footer"><span>LEARNING RECORD</span><span>01</span></div></article>
+        <article class="certificate"><span class="cert-seal">02</span><div><h3>Front-End Web Development</h3><p>Dicoding Academy · 2024</p></div><div class="cert-footer"><span>LEARNING RECORD</span><span>02</span></div></article>
+        <article class="certificate"><span class="cert-seal">03</span><div><h3>Java Programming Basics</h3><p>Oracle Academy · 2024</p></div><div class="cert-footer"><span>LEARNING RECORD</span><span>03</span></div></article>
+      </div>
+      <span class="sample-note">Ganti dengan sertifikat asli milikmu</span>
+    </section>
+
+    <section class="page deck-page contact-page" data-page="5" aria-label="Kontak" hidden>
+      <div class="contact-layout">
+        <div class="contact-content">
+          <div class="page-kicker">06 / Kontak</div>
+          <h2 class="page-title">Mari berbincang.<br><em>Ada ide yang ingin dibuat?</em></h2>
+          <p class="page-intro">Terbuka untuk kolaborasi, kesempatan baru, atau obrolan tentang hal yang sedang kamu buat.</p>
+          <div class="contact-grid" aria-label="Cara menghubungi Shofwa">
+            <a class="contact-card" href="https://github.com/sofwatunisa" target="_blank" rel="noreferrer">
+              <span class="contact-card-icon" aria-hidden="true">GH</span>
+              <span class="contact-card-copy"><strong>GitHub</strong><small>github.com/sofwatunisa</small></span>
+              <span class="outbound" aria-hidden="true">↗</span>
+            </a>
+            <a class="contact-card" href="https://www.linkedin.com/in/sofwa-tunnisa-670b22321/" target="_blank" rel="noreferrer">
+              <span class="contact-card-icon" aria-hidden="true">in</span>
+              <span class="contact-card-copy"><strong>LinkedIn</strong><small>sofwa-tunnisa</small></span>
+              <span class="outbound" aria-hidden="true">↗</span>
+            </a>
+            <a class="contact-card" href="https://www.instagram.com/sfwatunisaa/" target="_blank" rel="noreferrer">
+              <span class="contact-card-icon" aria-hidden="true">ig</span>
+              <span class="contact-card-copy"><strong>Instagram</strong><small>@sfwatunisaa</small></span>
+              <span class="outbound" aria-hidden="true">↗</span>
+            </a>
+            <a class="contact-card" href="mailto:sofwatunisa7@gmail.com">
+              <span class="contact-card-icon" aria-hidden="true">@</span>
+              <span class="contact-card-copy"><strong>Email</strong><small>sofwatunisa7@gmail.com</small></span>
+              <span class="outbound" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+        <aside class="contact-form-card">
+          <div class="contact-form-heading">
+            <div>
+              <h3>Kirim pesan</h3>
+              <p>Pesan akan disiapkan langsung untuk email saya.</p>
+            </div>
+            <span class="contact-status">EMAIL LANGSUNG</span>
+          </div>
+          <form id="contact-form">
+            <div class="form-field">
+              <label for="contact-name">Nama</label>
+              <input id="contact-name" name="name" type="text" autocomplete="name" placeholder="Namamu" required>
+            </div>
+            <div class="form-field">
+              <label for="contact-email">Email</label>
+              <input id="contact-email" name="email" type="email" autocomplete="email" placeholder="nama@email.com" required>
+            </div>
+            <div class="form-field">
+              <label for="contact-message">Pesan</label>
+              <textarea id="contact-message" name="message" rows="5" placeholder="Ceritakan sedikit tentang yang ingin kamu bahas..." required></textarea>
+            </div>
+            <button class="contact-submit" type="submit">Lanjutkan ke email <span aria-hidden="true">→</span></button>
+          </form>
+          <p class="contact-form-note">Tombol ini akan membuka aplikasi email di perangkatmu.</p>
+        </aside>
+      </div>
+    </section>
+
+    <nav class="pager" aria-label="Navigasi halaman portofolio" hidden>
+      <div class="pager-controls">
+        <button class="arrow-button" id="previous" type="button" aria-label="Halaman sebelumnya">‹</button>
+        <button class="arrow-button" id="next" type="button" aria-label="Halaman berikutnya">›</button>
+      </div>
+    </nav>
+  </main>
+
+  <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close" type="button" aria-label="Tutup detail proyek">×</button>
+      <div class="modal-label" id="modal-category"></div>
+      <h2 id="modal-title"></h2>
+      <p id="modal-description"></p>
+      <div class="modal-tags" id="modal-tags"></div>
+      <a class="modal-link" id="modal-link" href="#" target="_blank" rel="noreferrer" hidden>Buka tampilan proyek <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <script src="js/theme.js" defer></script>
+  <script src="js/index.js" defer></script>
+</body>
+</html>
